@@ -1,0 +1,12 @@
+# IDE Visual Studio Code
+.vscode/
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+# Archivos temporales
+*.tmp
+*.log
+*.bak
+# Carpeta node_modules (por si acaso)
+node_modules/
